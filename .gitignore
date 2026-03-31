@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pkl
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+
+# Database
+*.db
+
+# Data files (optional, remove if you want to include them)
+data/raw/
+data/processed/
